@@ -1,7 +1,0 @@
-ultralytics
-opencv-python
-supervision
-Pillow
-matplotlib
-seaborn
-customtkinter
